@@ -2,7 +2,7 @@ export default function About() {
   return (
     <main className="page">
       <span className="eyebrow">about me</span>
-      <h1>A little bit about Mika</h1>
+      <h1>A little bit about Maye</h1>
 
       <div className="card" style={{ marginTop: 18 }}>
         <span className="sticker">bio ✨</span>

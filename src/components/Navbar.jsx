@@ -11,7 +11,7 @@ export default function Navbar() {
     <div className="navbar-wrap">
       <nav className="navbar">
         <NavLink to="/" className="brand">
-          🎀 mika.dev
+          🎀 maye.dev
         </NavLink>
         <ul className="nav-links">
           <li>
